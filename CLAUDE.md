@@ -1,0 +1,25 @@
+# Puerto Ají — notas del proyecto
+
+Catálogo web estático (HTML + `data/productos.json` + JS vanilla) en GitHub Pages.
+Repo público `JorgeSantilli/puerto-aji`. Dominio `puertoaji.com.ar` (DNS en Cloudflare);
+`puertoají.com.ar` redirige 301 al principal.
+
+## Reglas
+- **No poner nombres de personas** en el sitio, commits ni textos: la dueña no quiere figurar.
+  La marca habla como "Puerto Ají" y la mascota "Capitán Quelopario" (ají rojo pirata).
+- Pedidos solo por WhatsApp `5492664830202` (botón por producto con mensaje pre-armado).
+- Descuento por pago en 1 pago varía por producto (5% o 10%): campo `descuento`.
+
+## Fuentes
+- Instagram @puertoaji: publica "FICHA DE PRODUCTO #N" con descripción, medidas y precio → de ahí
+  sale `productos.json` (fichas 1–15 relevadas el 2026-12-12; 6, 7 y 8 no llevan número en IG).
+- Facebook: perfil (no página) id 61592674946944 — no está en SMPost.
+- Drive (compartido por la cuenta de la marca): carpeta `1A_En0I1bRTeqxrphVUBNEIRMYHO2GxFa` con logos
+  y fotos de producto. Archivos privados: bajarlos con la sesión del usuario, no hay link público.
+
+## Estructura
+- `index.html` secciones: hero, catálogo, maderas, cómo comprar, footer.
+- `js/app.js` renderiza cards, filtros por categoría, modal (`#p-<id>` abre un producto directo).
+- `css/styles.css` paleta: crema `#f6ecdd`, madera `#8a5a33`, ají `#c8321e`, tinta `#2b1d14`.
+  Tipos: Fraunces (títulos), Nunito Sans (texto), Pirata One (acentos).
+- Preview local: `.claude/launch.json` → `npx serve -l 5500 .`
