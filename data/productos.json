@@ -2,10 +2,22 @@
   "actualizado": "2026-12-12",
   "whatsapp": "5492664830202",
   "categorias": [
-    { "id": "cuencos", "nombre": "Cuencos" },
-    { "id": "bandejas", "nombre": "Bandejas y platos" },
-    { "id": "tablas", "nombre": "Tablas" },
-    { "id": "cocina", "nombre": "Cocina" }
+    {
+      "id": "cuencos",
+      "nombre": "Cuencos"
+    },
+    {
+      "id": "bandejas",
+      "nombre": "Bandejas y platos"
+    },
+    {
+      "id": "tablas",
+      "nombre": "Tablas"
+    },
+    {
+      "id": "cocina",
+      "nombre": "Cocina"
+    }
   ],
   "productos": [
     {
@@ -16,10 +28,19 @@
       "madera": "Quebracho Blanco",
       "descripcion": "Pieza artesanal única de presencia imponente, torneada en Quebracho Blanco de las Sierras de San Luis. Su base elevada y acabado suave resaltan la veta natural de la madera.",
       "uso": "Centro de mesa elegante o frutera destacada.",
-      "medidas": ["32 cm de diámetro × 17 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 98000 }],
+      "medidas": [
+        "32 cm de diámetro × 17 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 98000
+        }
+      ],
       "descuento": 10,
-      "fotos": [],
+      "fotos": [
+        "cuenco-pie-quebracho-1.webp"
+      ],
       "destacado": true,
       "disponible": true,
       "ig": "https://www.instagram.com/p/Dbgw__TiMxL/"
@@ -32,8 +53,15 @@
       "madera": "Ciprés",
       "descripcion": "Pieza cálida y delicada, torneada artesanalmente en fina madera de Ciprés. Sus vetas suaves y tono natural la hacen perfecta para eventos especiales o meriendas cotidianas.",
       "uso": "Bombonera, servidor de muffins, masas o tortas.",
-      "medidas": ["27 cm de diámetro × 11 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 42000 }],
+      "medidas": [
+        "27 cm de diámetro × 11 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 42000
+        }
+      ],
       "descuento": 5,
       "fotos": [],
       "destacado": false,
@@ -48,10 +76,19 @@
       "madera": "Algarrobo",
       "descripcion": "Pieza clásica y robusta, torneada en Algarrobo de las Sierras de San Luis. Su diseño hondo y resistente lleva a la mesa lo mejor de nuestras tradiciones culinarias.",
       "uso": "Servir empanadas, asado, picadas o achuras.",
-      "medidas": ["30 cm de diámetro × 6 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 48000 }],
+      "medidas": [
+        "30 cm de diámetro × 6 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 48000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "bandeja-servidora-algarrobo-1.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DbgycE6lkA-/"
@@ -64,8 +101,15 @@
       "madera": "Algarrobo",
       "descripcion": "Pieza rústica y funcional para el asador que valora la tradición. Algarrobo nativo con prácticas asas de hierro para llevarla a la mesa con cortes y achuras.",
       "uso": "Servir asado.",
-      "medidas": ["62 × 24 cm, 3 cm de espesor"],
-      "variantes": [{ "nombre": "Unidad", "precio": 38000 }],
+      "medidas": [
+        "62 × 24 cm, 3 cm de espesor"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 38000
+        }
+      ],
       "descuento": 5,
       "fotos": [],
       "destacado": true,
@@ -80,8 +124,15 @@
       "madera": "Quebracho Blanco",
       "descripcion": "Pieza práctica, noble y versátil, pensada tanto para el trabajo diario en la cocina como para lucirse al servir una picada de quesos y fiambres.",
       "uso": "Picar verduras o servir picadas, quesos y fiambres.",
-      "medidas": ["30 cm de diámetro × 2,5 cm de espesor"],
-      "variantes": [{ "nombre": "Unidad", "precio": 29000 }],
+      "medidas": [
+        "30 cm de diámetro × 2,5 cm de espesor"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 29000
+        }
+      ],
       "descuento": 5,
       "fotos": [],
       "destacado": false,
@@ -96,10 +147,20 @@
       "madera": "Algarrobo",
       "descripcion": "El complemento definitivo para picadas y reuniones: un cuenco amplio para snacks y uno a la medida justa de salsas y dips. Con el sello Puerto Ají grabado a láser.",
       "uso": "Nachos, papas fritas o snacks en el grande; guacamole, cheddar o salsas en el chico.",
-      "medidas": ["Cuenco grande: 22 cm × 9 cm de alto", "Cuenco chico: 13 cm × 5 cm de alto"],
-      "variantes": [{ "nombre": "Set × 2", "precio": 45000 }],
+      "medidas": [
+        "Cuenco grande: 22 cm × 9 cm de alto",
+        "Cuenco chico: 13 cm × 5 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Set × 2",
+          "precio": 45000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "set-a-chip-a-dip-1.webp"
+      ],
       "destacado": true,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DboNMDClnUK/"
@@ -112,10 +173,20 @@
       "madera": "Algarrobo",
       "descripcion": "Robusta, elegante y versátil, para lucirse en momentos salados y dulces. Diseño hondo y bordes redondeados, con pulido artesanal que resalta la veta natural.",
       "uso": "Sándwiches, tortas, picadas o presentación en mesa.",
-      "medidas": ["30 cm de diámetro × 5 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 45000 }],
+      "medidas": [
+        "30 cm de diámetro × 5 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 45000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "bandeja-multiuso-algarrobo-1.webp",
+        "bandeja-multiuso-algarrobo-2.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DboWI8AlkiX/"
@@ -128,13 +199,25 @@
       "madera": "Algarrobo",
       "descripcion": "La rusticidad del algarrobo con un acabado pulido elegante. Grabado láser con el logo de Puerto Ají en la base.",
       "uso": "Ensaladas, guarniciones o fruteros.",
-      "medidas": ["Grande: 26 cm × 10 cm de alto", "Mediana: 25 cm × 8 cm de alto"],
+      "medidas": [
+        "Grande: 26 cm × 10 cm de alto",
+        "Mediana: 25 cm × 8 cm de alto"
+      ],
       "variantes": [
-        { "nombre": "Grande", "precio": 38000 },
-        { "nombre": "Mediana", "precio": 35000 }
+        {
+          "nombre": "Grande",
+          "precio": 38000
+        },
+        {
+          "nombre": "Mediana",
+          "precio": 35000
+        }
       ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "ensaladeras-algarrobo-1.webp",
+        "ensaladeras-algarrobo-2.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DbqYgYolprT/"
@@ -147,10 +230,19 @@
       "madera": "Quebracho Blanco",
       "descripcion": "Pieza imponente y pesada en selecto Quebracho Blanco. Su amplitud y profundidad la convierten en el centro de la mesa para compartir grandes comidas.",
       "uso": "Ensaladera familiar, cazuelas y guisos, o panera de gran capacidad.",
-      "medidas": ["30 cm de diámetro × 10 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 62000 }],
+      "medidas": [
+        "30 cm de diámetro × 10 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 62000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "cuenco-grande-quebracho-1.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/Dbqq0WLlq_7/"
@@ -163,10 +255,19 @@
       "madera": "Ciprés",
       "descripcion": "Ciprés de vetas rojizas y detalles rústicos, con la frase «EL PAN DE CADA DÍA» y el sello del Capitán grabados a láser en el centro.",
       "uso": "Pan, tortas fritas, masas dulces, desayunos y meriendas.",
-      "medidas": ["33 cm de diámetro × 6 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 35000 }],
+      "medidas": [
+        "33 cm de diámetro × 6 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 35000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "panera-cipres-pan-de-cada-dia-1.webp"
+      ],
       "destacado": true,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DbtKWLRFjpo/"
@@ -179,10 +280,19 @@
       "madera": "Quebracho Blanco",
       "descripcion": "Robusta y pesada, con el grabado láser central del Capitán Quelopario disfrutando de una buena pizza. Un detalle con personalidad para tu mesa.",
       "uso": "Pizzas caseras, picadas abundantes, tartas o panes.",
-      "medidas": ["33,5 cm de diámetro × 4 cm de alto"],
-      "variantes": [{ "nombre": "Unidad", "precio": 38000 }],
+      "medidas": [
+        "33,5 cm de diámetro × 4 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 38000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "pizzera-quebracho-capitan-1.webp"
+      ],
       "destacado": true,
       "disponible": true,
       "ig": "https://www.instagram.com/p/Dbv3OVHFhyU/"
@@ -195,8 +305,16 @@
       "madera": "Algarrobo",
       "descripcion": "Torneado a mano en algarrobo noble, con grabado láser «San Luis». Incluye pilón a juego. Libera todo el aroma de especias, hierbas y ajos.",
       "uso": "Especias, hierbas secas, semillas, pimienta y aderezos.",
-      "medidas": ["12 cm de diámetro × 10 cm de alto", "Incluye pilón de algarrobo"],
-      "variantes": [{ "nombre": "Unidad", "precio": 32000 }],
+      "medidas": [
+        "12 cm de diámetro × 10 cm de alto",
+        "Incluye pilón de algarrobo"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 32000
+        }
+      ],
       "descuento": 5,
       "fotos": [],
       "destacado": false,
@@ -211,10 +329,19 @@
       "madera": "Algarrobo",
       "descripcion": "Gran presencia y robustez. Conserva la temperatura de locros, guisos y carnes. La tapa lleva grabada la flor del cedrón de campo, homenaje a la flora de las sierras.",
       "uso": "Servir comidas calientes: locro, guisos, roast beef, asado.",
-      "medidas": ["33 cm de diámetro × 25 cm de alto (con tapa)"],
-      "variantes": [{ "nombre": "Unidad", "precio": 120000 }],
+      "medidas": [
+        "33 cm de diámetro × 25 cm de alto (con tapa)"
+      ],
+      "variantes": [
+        {
+          "nombre": "Unidad",
+          "precio": 120000
+        }
+      ],
       "descuento": 10,
-      "fotos": [],
+      "fotos": [
+        "cuenco-tapa-comidas-calientes-1.webp"
+      ],
       "destacado": true,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DcMMdSBltmU/"
@@ -227,13 +354,25 @@
       "madera": "Algarrobo",
       "descripcion": "Diámetro generoso y bordes definidos: verdaderas fuentes individuales para disfrutar el asado con guarniciones sin volcar nada. También para pizzas, empanadas y picadas.",
       "uso": "Plato individual amplio o fuente para asado, ensaladas, pizzas y empanadas.",
-      "medidas": ["30 cm de diámetro × 3 cm de alto"],
+      "medidas": [
+        "30 cm de diámetro × 3 cm de alto"
+      ],
       "variantes": [
-        { "nombre": "Unidad", "precio": 23000 },
-        { "nombre": "Set × 2", "precio": 45000 }
+        {
+          "nombre": "Unidad",
+          "precio": 23000
+        },
+        {
+          "nombre": "Set × 2",
+          "precio": 45000
+        }
       ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "platos-asadores-algarrobo-1.webp",
+        "platos-asadores-algarrobo-2.webp",
+        "platos-asadores-algarrobo-3.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DcTipGPFrC-/"
@@ -246,10 +385,20 @@
       "madera": "Algarrobo",
       "descripcion": "Dos tamaños complementarios para vestir la mesa: la grande para asado, paneras o tartas; la chica para empanadas, sándwiches, canapés o picadas.",
       "uso": "Empanadas, sándwiches, asado, panificados, tartas y picadas.",
-      "medidas": ["Grande: 32,5 cm × 4,5 cm de alto", "Chica: 28 cm × 3,5 cm de alto"],
-      "variantes": [{ "nombre": "Set × 2", "precio": 67000 }],
+      "medidas": [
+        "Grande: 32,5 cm × 4,5 cm de alto",
+        "Chica: 28 cm × 3,5 cm de alto"
+      ],
+      "variantes": [
+        {
+          "nombre": "Set × 2",
+          "precio": 67000
+        }
+      ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "set-bandejas-algarrobo-1.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DekCfMFlj5t/"
