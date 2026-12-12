@@ -63,7 +63,10 @@
         }
       ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "fuente-pie-cipres-1.webp",
+        "fuente-pie-cipres-2.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/Dbgx9leFrtT/"
@@ -87,7 +90,9 @@
       ],
       "descuento": 5,
       "fotos": [
-        "bandeja-servidora-algarrobo-1.webp"
+        "bandeja-servidora-algarrobo-1.webp",
+        "bandeja-servidora-algarrobo-2.webp",
+        "bandeja-servidora-algarrobo-3.webp"
       ],
       "destacado": false,
       "disponible": true,
@@ -111,7 +116,9 @@
         }
       ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "tabla-asado-asas-hierro-1.webp"
+      ],
       "destacado": true,
       "disponible": true,
       "ig": "https://www.instagram.com/p/DbjAEjLCxN1/"
@@ -134,7 +141,11 @@
         }
       ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "tabla-redonda-quebracho-1.webp",
+        "tabla-redonda-quebracho-2.webp",
+        "tabla-redonda-quebracho-3.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/Dbg0zE1lj9h/"
@@ -159,7 +170,8 @@
       ],
       "descuento": 5,
       "fotos": [
-        "set-a-chip-a-dip-1.webp"
+        "set-a-chip-a-dip-1.webp",
+        "set-a-chip-a-dip-2.webp"
       ],
       "destacado": true,
       "disponible": true,
@@ -185,7 +197,8 @@
       "descuento": 5,
       "fotos": [
         "bandeja-multiuso-algarrobo-1.webp",
-        "bandeja-multiuso-algarrobo-2.webp"
+        "bandeja-multiuso-algarrobo-2.webp",
+        "bandeja-multiuso-algarrobo-3.webp"
       ],
       "destacado": false,
       "disponible": true,
@@ -216,7 +229,8 @@
       "descuento": 5,
       "fotos": [
         "ensaladeras-algarrobo-1.webp",
-        "ensaladeras-algarrobo-2.webp"
+        "ensaladeras-algarrobo-2.webp",
+        "ensaladeras-algarrobo-3.webp"
       ],
       "destacado": false,
       "disponible": true,
@@ -241,7 +255,9 @@
       ],
       "descuento": 5,
       "fotos": [
-        "cuenco-grande-quebracho-1.webp"
+        "cuenco-grande-quebracho-1.webp",
+        "cuenco-grande-quebracho-2.webp",
+        "cuenco-grande-quebracho-3.webp"
       ],
       "destacado": false,
       "disponible": true,
@@ -266,7 +282,8 @@
       ],
       "descuento": 5,
       "fotos": [
-        "panera-cipres-pan-de-cada-dia-1.webp"
+        "panera-cipres-pan-de-cada-dia-1.webp",
+        "panera-cipres-pan-de-cada-dia-2.webp"
       ],
       "destacado": true,
       "disponible": true,
@@ -291,7 +308,9 @@
       ],
       "descuento": 5,
       "fotos": [
-        "pizzera-quebracho-capitan-1.webp"
+        "pizzera-quebracho-capitan-1.webp",
+        "pizzera-quebracho-capitan-2.webp",
+        "pizzera-quebracho-capitan-3.webp"
       ],
       "destacado": true,
       "disponible": true,
@@ -316,7 +335,11 @@
         }
       ],
       "descuento": 5,
-      "fotos": [],
+      "fotos": [
+        "mortero-algarrobo-1.webp",
+        "mortero-algarrobo-2.webp",
+        "mortero-algarrobo-3.webp"
+      ],
       "destacado": false,
       "disponible": true,
       "ig": "https://www.instagram.com/p/Dbv3pReFhMH/"
@@ -340,7 +363,9 @@
       ],
       "descuento": 10,
       "fotos": [
-        "cuenco-tapa-comidas-calientes-1.webp"
+        "cuenco-tapa-comidas-calientes-1.webp",
+        "cuenco-tapa-comidas-calientes-2.webp",
+        "cuenco-tapa-comidas-calientes-3.webp"
       ],
       "destacado": true,
       "disponible": true,
@@ -397,7 +422,9 @@
       ],
       "descuento": 5,
       "fotos": [
-        "set-bandejas-algarrobo-1.webp"
+        "set-bandejas-algarrobo-1.webp",
+        "set-bandejas-algarrobo-2.webp",
+        "set-bandejas-algarrobo-3.webp"
       ],
       "destacado": false,
       "disponible": true,

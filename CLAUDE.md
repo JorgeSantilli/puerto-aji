@@ -15,7 +15,10 @@ Repo público `JorgeSantilli/puerto-aji`. Dominio `puertoaji.com.ar` (DNS en Clo
   sale `productos.json` (fichas 1–15 relevadas el 2026-12-12; 6, 7 y 8 no llevan número en IG).
 - Facebook: perfil (no página) id 61592674946944 — no está en SMPost.
 - Drive (compartido por la cuenta de la marca): carpeta `1A_En0I1bRTeqxrphVUBNEIRMYHO2GxFa` con logos
-  y fotos de producto. Archivos privados: bajarlos con la sesión del usuario, no hay link público.
+  y fotos sueltas. Archivos privados: bajarlos con la sesión del usuario, no hay link público.
+  De ahí salen solo los assets de marca (`img/marca/`).
+- **Fotos de producto = las del carrusel de cada ficha en Instagram** (no las del Drive: no tienen
+  nombre y es fácil asignarlas mal). Archivo `img/productos/<id>-<n>.webp`, cuadradas ≤1000 px.
 
 ## Estructura
 - `index.html` secciones: hero, catálogo, maderas, cómo comprar, footer.
