@@ -32,3 +32,8 @@ Si el cert de Pages se traba: quitar y volver a poner el dominio (`gh api -X PUT
 - `css/styles.css` paleta: crema `#f6ecdd`, madera `#8a5a33`, ají `#c8321e`, tinta `#2b1d14`.
   Tipos: Fraunces (títulos), Nunito Sans (texto), Pirata One (acentos).
 - Preview local: `.claude/launch.json` → `npx serve -l 5500 .`
+
+## Analytics y Search Console
+GA4 propiedad `569550808` (`G-H21EC4L4SC`, cuenta Analytics "Puerto Ají"), tag en el `<head>` de
+`index.html`. Search Console `https://puertoaji.com.ar/` verificado por meta (no borrar el
+`google-site-verification`), `sitemap.xml` enviado. Se consultan desde MCP-SMPost (`ga_*`, `gsc_*`).
