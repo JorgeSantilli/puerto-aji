@@ -4,6 +4,12 @@ Catálogo web estático (HTML + `data/productos.json` + JS vanilla) en GitHub Pa
 Repo público `JorgeSantilli/puerto-aji`. Dominio `puertoaji.com.ar` (DNS en Cloudflare);
 `puertoají.com.ar` redirige 301 al principal.
 
+DNS: NS `kyle`/`nelly.ns.cloudflare.com`. `puertoaji.com.ar` → registros A/AAAA de GitHub Pages en
+"Solo DNS" (sin proxy, si no GitHub no renueva el cert). `puertoají.com.ar` (`xn--puertoaj-j2a`) →
+A 192.0.2.1 con proxy + Redirect Rule 301 a `https://puertoaji.com.ar` + ruta.
+Si el cert de Pages se traba: quitar y volver a poner el dominio (`gh api -X PUT .../pages`), y luego
+`git pull` (GitHub commitea el CNAME).
+
 ## Reglas
 - **No poner nombres de personas** en el sitio, commits ni textos: la dueña no quiere figurar.
   La marca habla como "Puerto Ají" y la mascota "Capitán Quelopario" (ají rojo pirata).
